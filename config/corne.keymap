@@ -28,12 +28,12 @@
                 lower_layer {
 // -----------------------------------------------------------------------------------------
 // |  TAB |  fn9| fn10| fn11| fn12|     |   |  7  |  8  |  9  |  *  |  /  | BSPC |
-// | BTCLR|  fn5| fn6 | fn7 | fn8 |     |   |  4  |  5  |  6  |  0  |  \  |      |
+// | BTCLR|  fn5| fn6 | fn7 | fn8 |     |   |  4  |  5  |  6  |  0  |  \  |   ctrl alt del   |
 // | SHFT |  fn1| fn2 | fn3 | fn4 |     |   |  1  |  2  |  3  |  +  |  -  |      |
 //                    | GUI |     | SPC |   | ENT |     | ALT |
                         bindings = <
    &kp TAB &kp F9 &kp F10 &kp F11 &kp F12  &trans          &kp N7 &kp N8 &kp N9 &kp ASTRK &kp FSLH &kp BSPC
-   &bt BT_CLR &kp F5 &kp F6 &kp F7 &kp F8  &trans       &kp N4 &kp N5 &kp N6 &kp N0 &kp BSLH &trans
+   &bt BT_CLR &kp F5 &kp F6 &kp F7 &kp F8  &trans       &kp N4 &kp N5 &kp N6 &kp N0 &kp BSLH &kp LC(LA(DEL))
    &kp LSHFT  &kp F1 &kp F2 &kp F3 &kp F4  &trans       &kp N1 &kp N2 &kp N3 &kp PLUS &kp MINUS &trans
                         &kp LGUI  &trans &kp SPACE      &kp RET  &trans   &kp RALT
                         >;
@@ -46,7 +46,7 @@
 // | SHFT | BT1 | BT2 | BT3 | BT4 |STUNL|   |  _  |  +  |  {  |  }  | "|" |  ~   |
 //                    | GUI |     | SPC |   | ENT |     | ALT |
                         bindings = <
-   &kp TAB &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT                         &kp CARET &kp AMPS  &kp ASTRK &kp LPAR &trans &kp BSPC
+   &kp TAB &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT                         &kp CARET &kp AMPS  &kp ASTRK &kp LPAR &kp RPAR &kp BSPC
    &kp LCTRL &kp LEFT &kp DOWN &kp UP &kp RIGHT &trans                         &kp MINUS &kp EQUAL &kp LBKT  &kp RBKT &kp COLON &kp GRAVE
    &kp LSHFT &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4 &studio_unlock        &kp UNDER &kp PLUS  &kp LBRC  &kp RBRC &kp PIPE &kp TILDE
                         &kp LGUI &trans &kp SPACE                               &kp RET   &trans    &kp RALT
@@ -54,3 +54,4 @@
                 };
         };
 };
+
